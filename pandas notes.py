@@ -1,7 +1,7 @@
 import pandas as pd
 
 data = {
-    "name":["sumay", "ram", "vijay", "yogesh", "tode","anurag","rohan","maya"],
+    "name":["sumay", "dean", "john", "roman", "kane","undertaker","usos","randy"],
     "age":[20,30,40,50,60,70,80,90],
     "salary":[60000,20000,30000,80000,10000,40000,90000,80000],
     "city":["cpur", "npur", "pune", "mumbai", "goa", "delhi", "usa", "uk"]
@@ -32,7 +32,7 @@ df = pd.DataFrame(data)
 # df.drop(columns=["city", 'salary'], inplace=True) #remove single or multiple column from the table
 
 data1 = {
-    "name":["vaibhav", "sam", "harshad", "rishika", "ishika","nikki","rahul","shubham"],
+    "name":["john", "dean", "roman", "undertaker", "kane","steve","khali","randy"],
     "age":[20,30,None,50,60,70,80,90],
     "salary":[10000,20000,None,40000,50000,60000,70000,80000],
     "city":["cpur", "npur", None, "mumbai", "goa", "delhi", "usa", "uk"]
